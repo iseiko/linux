@@ -14,22 +14,22 @@ A oficina é dividida em três ciclos. Do básico até o avançado. No final de 
 ```text
 linux/
 ├── topics/
-│   ├── Cicles/
-│   │   ├── Cicle 1 - Essentials/       Ciclo I
+│   ├── Cycles/
+│   │   ├── Cycle 1 - Essentials/       Ciclo I
 │   │   │   ├── aulas/                  Material escrito de cada tópico
 │   │   │   ├── slides/                 Apresentações utilizadas nas aulas
 │   │   │   ├── labs/                   Atividades práticas
 │   │   │   ├── resources/              Materiais de apoio
 │   │   │   └── saiba_mais.md           Dúvidas comuns e aprofundamentos
 │   │   │
-│   │   ├── Cicle 2 - Core/             Ciclo II
+│   │   ├── Cycle 2 - Core/             Ciclo II
 │   │   │   ├── aulas/
 │   │   │   ├── slides/
 │   │   │   ├── labs/
 │   │   │   ├── resources/
 │   │   │   └── saiba_mais.md
 │   │   │
-│   │   └── Cicle 3 - Advanced/         Ciclo III
+│   │   └── Cycle 3 - Advanced/         Ciclo III
 │   │       ├── aulas/
 │   │       ├── slides/
 │   │       ├── labs/
@@ -38,9 +38,9 @@ linux/
 │   │       └── decisions.md        As decisões técnicas do Ciclo III
 │   │
 │   └── Lesson Plans/                   Planos de ensino
-│       ├── Plan Cicle 1
-│       ├── Plan Cicle 2
-│       └── Plan Cicle 3
+│       ├── Plan Cycle 1
+│       ├── Plan Cycle 2
+│       └── Plan Cycle 3
 │
 ├── README.md
 └── distributions.md                    Guia de distribuições Linux

@@ -63,4 +63,4 @@
 - Uso da máquina virtual como laboratório;
 - Ambiente para experimentação estrutural.
 
-Continue em [[Plan Cicle 3]]
+Continue em [[Plan Cycle 3]]

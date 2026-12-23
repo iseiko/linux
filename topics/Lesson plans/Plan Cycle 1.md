@@ -1,4 +1,4 @@
-# Cicle I - Essentials
+# Cycle I - Essentials
 
 ## Conteúdo Programático
 
@@ -100,4 +100,4 @@
 - Atualizações e gerenciamento de pacotes;
 - Noções introdutórias de boas práticas de segurança.
 
-Continue em [[Plan Cicle 2]]
+Continue em [[Plan Cycle 2]]
